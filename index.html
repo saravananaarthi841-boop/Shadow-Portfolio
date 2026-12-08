@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a B.Tech Information Technology student and aspiring full-stack developer.">
+  <title>My Portfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰ Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Hello, welcome to my portfolio</p>
+          <h1>Hi, I'm <span>S. Aarthi</span><br>Aspiring Full Stack Developer.</h1>
+          <p class="intro">I am an Information Technology student who enjoys creating simple, useful and user-friendly web applications. I am learning and improving my skills every day.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">View My Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="avatar">SA</div>
+          <h2>S. Aarthi</h2>
+          <p>B.Tech IT Student</p>
+          <p style="margin-top:12px">Interested in Web Development • UI Design • Problem Solving</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A little about my background, education and what I enjoy learning.</p>
+        <div class="about-grid">
+          <article class="card">
+            <h3>Who I Am</h3>
+            <p class="muted">I am a B.Tech Information Technology student and an aspiring full stack developer. I enjoy learning how websites work, designing clean web pages and building projects that solve everyday problems. I am looking for opportunities to gain practical experience and grow as a developer.</p>
+          </article>
+          <article class="card">
+            <h3>Education</h3>
+            <div class="education-line">
+              <strong>B.Tech – Information Technology</strong>
+              <span class="muted">J.P College of Engineering</span>
+              <span class="muted">B.Tech IT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Tools</h2>
+        <p class="section-subtitle">Technologies I have learned or am currently practising. Edit this list to match your actual skill level.</p>
+        <div class="skills-grid">
+          <div class="skill">HTML5<small>Structure</small></div>
+          <div class="skill">CSS3<small>Styling & Layout</small></div>
+          <div class="skill">JavaScript<small>Web Interactivity</small></div>
+          <div class="skill">React.js<small>Frontend Basics</small></div>
+          <div class="skill">Node.js<small>Backend Basics</small></div>
+          <div class="skill">Express.js<small>Server Basics</small></div>
+          <div class="skill">MongoDB<small>Database Basics</small></div>
+          <div class="skill">Git & GitHub<small>Version Control</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-subtitle">A few academic and practice projects. Replace the descriptions with the exact work you have completed.</p>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <span class="project-tag">Academic Project</span>
+            <h3>Student Attendance Monitoring System</h3>
+            <p>A proposed attendance management application designed to help colleges record and monitor student attendance. The concept includes location-based attendance checks and attendance reports for staff.</p>
+            <div class="tech-list"><span>Android</span><span>Biometric Concept</span><span>Database</span></div>
+          </article>
+          <article class="card project-card">
+            <span class="project-tag">Frontend Practice</span>
+            <h3>Project Management Dashboard</h3>
+            <p>A simple dashboard that displays project tasks and their progress. Users can enter a new task and add it to the task list using JavaScript.</p>
+            <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Have a project idea or want to connect? Send me a message using the form.</p>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Let's Connect</h3>
+            <p class="muted">Email: saravananaarthi841@gmail.com</p>
+            <p class="muted">Location: Tamil Nadu, India</p>
+            <p class="muted" style="margin-top:14px">You can add your LinkedIn and GitHub profile links here.</p>
+          </div>
+          <div class="card">
+            <form id="contactForm" novalidate>
+              <div>
+                <label for="name">S. Aarthi</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
+                <div class="error" id="nameError"></div>
+              </div>
+              <div>
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email" autocomplete="email">
+                <div class="error" id="emailError"></div>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Write your message"></textarea>
+                <div class="error" id="messageError"></div>
+              </div>
+              <button class="btn" type="submit">Validate Message</button>
+              <p class="success" id="formStatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> S. Aarthi. Built with HTML, CSS & JavaScript.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
